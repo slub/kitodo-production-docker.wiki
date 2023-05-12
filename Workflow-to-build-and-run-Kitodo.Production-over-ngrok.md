@@ -2,7 +2,7 @@ If you want to build and run Kitodo.Production from a specific branch of a repos
 
 This repository contains a workflow with the help of which you can brew and launch Kitodo.Production. Via ngrok you can then access Kitodo.Production, the log viewer and the file browser via a URL.
 
-To do this you have to fork this repository, register with ngrok and set the Auth token of ngrok as repository secret (Settings -> Secrets and variables -> Action -> New repository secret) with the name `NGROK_AUTH_TOKEN`.
+To do this you have to fork this repository, register with ngrok and set the Auth token of ngrok as repository secret (`Settings -> Secrets and variables -> Action -> New repository secret`) with the name `NGROK_AUTH_TOKEN`.
 
 Under Actions of fork repository you will find the workflow `Build and run Kitodo.Production over ngrok`. With click on that workflow a page with last workflow runs will be opened. When you click the button `Run workflow` following popup will be displayed.
 
